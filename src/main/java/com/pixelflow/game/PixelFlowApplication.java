@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class MyGameApplication {
+public class PixelFlowApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(MyGameApplication.class, args);
+		SpringApplication.run(PixelFlowApplication.class, args);
 	}
 
 }
